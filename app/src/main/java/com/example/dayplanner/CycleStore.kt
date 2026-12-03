@@ -1,5 +1,3 @@
-package com.example.dayplanner
-
 import android.content.Context
 import org.json.JSONArray
 import org.json.JSONObject

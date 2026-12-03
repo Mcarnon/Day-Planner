@@ -1,5 +1,3 @@
-package com.example.dayplanner
-
 import android.content.Context
 import android.view.MotionEvent
 import android.view.ViewConfiguration
@@ -25,14 +23,17 @@ class DayColumnView @JvmOverloads constructor(
                 moved = false
                 return true
             }
+
             MotionEvent.ACTION_MOVE -> {
                 if (abs(event.y - downY) > touchSlop) moved = true
                 return true
             }
+
             MotionEvent.ACTION_UP -> {
                 if (!moved) onDayTap?.invoke()
                 return true
             }
+
             MotionEvent.ACTION_CANCEL -> return true
         }
         return super.onTouchEvent(event)

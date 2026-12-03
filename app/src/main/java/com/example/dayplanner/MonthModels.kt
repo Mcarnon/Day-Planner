@@ -1,5 +1,3 @@
-package com.example.dayplanner
-
 data class MonthCell(
     val dateKey: String,
     val dayOfMonth: Int,

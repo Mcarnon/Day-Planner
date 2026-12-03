@@ -1,5 +1,3 @@
-package com.example.dayplanner
-
 import android.graphics.Typeface
 import android.graphics.drawable.GradientDrawable
 import android.view.LayoutInflater

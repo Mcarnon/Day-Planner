@@ -1,5 +1,3 @@
-package com.example.dayplanner
-
 enum class RepeatMode(val label: String) {
     NONE("仅一次"),
     DAILY("每天"),

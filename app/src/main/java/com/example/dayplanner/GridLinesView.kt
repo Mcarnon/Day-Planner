@@ -1,5 +1,3 @@
-package com.example.dayplanner
-
 import android.content.Context
 import android.graphics.Canvas
 import android.graphics.Paint

@@ -1,5 +1,3 @@
-package com.example.dayplanner
-
 import java.util.Locale
 
 object TimeUtils {

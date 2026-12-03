@@ -1,5 +1,3 @@
-package com.example.dayplanner
-
 data class ScheduleCycle(
     val id: Long,
     val name: String,

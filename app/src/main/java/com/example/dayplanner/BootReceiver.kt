@@ -1,5 +1,3 @@
-package com.example.dayplanner
-
 import android.content.BroadcastReceiver
 import android.content.Context
 import android.content.Intent

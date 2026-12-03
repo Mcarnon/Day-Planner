@@ -1,5 +1,3 @@
-package com.example.dayplanner
-
 import android.Manifest
 import android.app.AlarmManager
 import android.app.DatePickerDialog

@@ -1,5 +1,3 @@
-package com.example.dayplanner
-
 import android.content.Context
 
 /** 保存用户设置的“日时间节点”，只用于在周视图里画参考线 */
