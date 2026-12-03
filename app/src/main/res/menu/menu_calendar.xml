@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/actionPrev"
+        android:icon="@drawable/ic_chevron_left"
+        android:title="上一周"
+        app:showAsAction="always" />
+
+    <item
+        android:id="@+id/actionNext"
+        android:icon="@drawable/ic_chevron_right"
+        android:title="下一周"
+        app:showAsAction="always" />
+
+    <item
+        android:id="@+id/actionToggleView"
+        android:icon="@drawable/ic_calendar_month"
+        android:title="切换到月视图"
+        app:showAsAction="always" />
+
+    <item
+        android:id="@+id/actionSettings"
+        android:icon="@drawable/ic_settings"
+        android:title="时间管理"
+        app:showAsAction="always" />
+</menu>

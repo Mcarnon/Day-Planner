@@ -1,0 +1,42 @@
+# Gradle / 构建缓存
+.gradle/
+.gradle-home/
+build/
+app/build/
+.kotlin/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# 本地环境配置
+local.properties
+keystore.properties
+
+# 签名文件（千万不要提交）
+keystore/
+*.jks
+*.keystore
+*.p12
+*.pfx
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+.navigation/
+
+# 构建产物
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+*.hprof
+*.log
+
+# 其他本地文件
+.DS_Store
+Thumbs.db
+google-services.json

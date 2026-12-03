@@ -1,0 +1,38 @@
+<resources>
+    <!-- 主色：清爽的课程表蓝 -->
+    <color name="md_primary">#4C7DF0</color>
+    <color name="date_today">#22A06B</color>
+    <color name="selected_column">#104C7DF0</color>
+    <color name="md_on_primary">#FFFFFF</color>
+    <color name="md_primary_container">#E8EFFF</color>
+    <color name="md_on_primary_container">#16337A</color>
+
+    <!-- 辅助色：提醒橙 -->
+    <color name="md_secondary">#FF9F43</color>
+    <color name="md_on_secondary">#3A2100</color>
+    <color name="md_secondary_container">#FFF0DF</color>
+    <color name="md_on_secondary_container">#5C3200</color>
+
+    <color name="md_surface">#FFFFFF</color>
+    <color name="md_on_surface">#1B2333</color>
+    <color name="md_surface_variant">#EEF2F9</color>
+    <color name="md_on_surface_variant">#6B7688</color>
+    <color name="md_outline">#DDE3ED</color>
+    <color name="md_outline_variant">#EFF2F8</color>
+    <color name="md_error">#E5484D</color>
+
+    <!-- 页面与课程表专用 -->
+    <color name="page_bg">#F4F6FB</color>
+    <color name="text_primary">#1C2434</color>
+    <color name="text_secondary">#7C879B</color>
+    <color name="text_tertiary">#A6B0C2</color>
+    <color name="grid_line">#EEF1F7</color>
+    <color name="grid_time_bg">#F9FBFE</color>
+    <color name="today_column_bg">#F4F8FF</color>
+    <color name="header_start">#5B8DF7</color>
+    <color name="header_end">#3D6BE0</color>
+    <color name="header_text_secondary">#D6E2FF</color>
+
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>
